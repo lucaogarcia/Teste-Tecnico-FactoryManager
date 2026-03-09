@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "rawMaterials": "Matérias-Primas",
+    "products": "Produtos",
+    "optimization": "Otimização"
+  },
+  "rawMaterial": {
+    "title": "Matérias-Primas",
+    "new": "Nova Matéria-Prima",
+    "code": "Código",
+    "name": "Nome",
+    "stock": "Estoque",
+    "unit": "Unidade",
+    "actions": "Ações"
+  },
+  "product": {
+    "title": "Produtos",
+    "new": "Novo Produto",
+    "code": "Código",
+    "name": "Nome",
+    "value": "Valor",
+    "composition": "Composição",
+    "addMaterial": "Adicionar Insumo"
+  },
+  "optimization": {
+    "title": "Otimização de Produção",
+    "run": "Executar Otimização",
+    "totalRevenue": "Receita Total Estimada",
+    "noResults": "Estoque insuficiente para produção",
+    "methodNote": "O cálculo considera o estoque atual e busca a combinação de produtos com maior receita total.",
+    "qty": "Qtd. a Produzir",
+    "unitValue": "Valor Unitário",
+    "totalPerProduct": "Receita do Produto"
+  },
+  "unit": {
+    "GRAMS": "Gramas (g)",
+    "KILOGRAMS": "Quilogramas (kg)",
+    "MILLILITERS": "Mililitros (ml)",
+    "LITERS": "Litros (L)",
+    "UNITS": "Unidades (un)"
+  },
+  "auth": {
+    "signIn": "Entrar",
+    "register": "Cadastrar",
+    "username": "Usuário",
+    "password": "Senha",
+    "confirmPassword": "Confirmar Senha",
+    "createAccount": "Criar conta",
+    "firstAccessHint": "No primeiro acesso, use \"Cadastrar\" para criar sua conta.",
+    "invalidCredentials": "Usuário ou senha inválidos.",
+    "usernameInUse": "Nome de usuário já está em uso.",
+    "accountCreated": "Conta criada! Você já pode entrar.",
+    "fieldRequired": "Usuário e senha são obrigatórios.",
+    "passwordMismatch": "As senhas não coincidem.",
+    "logout": "Sair"
+  },
+  "common": {
+    "edit": "Editar",
+    "delete": "Excluir",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "loading": "Carregando...",
+    "deleteConfirm": "Deseja excluir este item?",
+    "saved": "Salvo",
+    "saveError": "Erro ao salvar",
+    "deleted": "Excluído",
+    "deleteError": "Erro ao excluir",
+    "calculating": "Calculando otimização...",
+    "noMaterialsAdded": "nenhum insumo adicionado",
+    "addAtLeastOne": "Adicione pelo menos um insumo.",
+    "noRawMaterials": "Nenhuma matéria-prima cadastrada.",
+    "noProducts": "Nenhum produto cadastrado.",
+    "materials": "insumo(s)"
+  }
+}

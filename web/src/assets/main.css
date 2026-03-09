@@ -1,0 +1,180 @@
+:root {
+  --color-bg: #0f1117;
+  --color-surface: #1a1d27;
+  --color-surface-2: #22263a;
+  --color-border: #2e3347;
+  --color-accent: #f59e0b;
+  --color-accent-hover: #d97706;
+  --color-text: #e2e8f0;
+  --color-text-muted: #64748b;
+  --color-success: #10b981;
+  --color-danger: #ef4444;
+  --font-mono: 'Courier New', monospace;
+  --font-sans: system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.p-datatable {
+  background: var(--color-surface) !important;
+  color: var(--color-text) !important;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  background: var(--color-surface-2) !important;
+  color: var(--color-text-muted) !important;
+  border-color: var(--color-border) !important;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.p-datatable .p-datatable-tbody > tr {
+  background: var(--color-surface) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+  transition: background 0.15s;
+}
+
+.p-datatable .p-datatable-tbody > tr:hover {
+  background: var(--color-surface-2) !important;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  border-color: var(--color-border) !important;
+}
+
+.p-dialog {
+  background: var(--color-surface) !important;
+  color: var(--color-text) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+}
+
+.p-dialog .p-dialog-header {
+  background: var(--color-surface-2) !important;
+  color: var(--color-text) !important;
+  border-bottom: 1px solid var(--color-border) !important;
+  padding: 16px 20px !important;
+  border-top-left-radius: 14px !important;
+  border-top-right-radius: 14px !important;
+}
+
+.p-dialog .p-dialog-content {
+  background: var(--color-surface) !important;
+  color: var(--color-text) !important;
+  padding: 20px !important;
+  padding-top: 24px !important;
+}
+
+.p-dialog .p-dialog-footer {
+  background: var(--color-surface) !important;
+  border-top: 1px solid var(--color-border) !important;
+  padding: 12px 20px 16px !important;
+}
+
+.p-inputtext,
+.p-select,
+.p-inputnumber-input {
+  background: var(--color-surface-2) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+
+.p-inputtext:focus,
+.p-select:focus,
+.p-inputnumber-input:focus {
+  border-color: var(--color-accent) !important;
+  box-shadow: 0 0 0 1px var(--color-accent) !important;
+}
+
+.p-select-overlay {
+  background: var(--color-surface-2) !important;
+  border-color: var(--color-border) !important;
+}
+
+.p-select-option {
+  color: var(--color-text) !important;
+}
+
+.p-select-option:hover,
+.p-select-option.p-highlight {
+  background: var(--color-surface) !important;
+  color: var(--color-accent) !important;
+}
+
+.p-button.p-button-accent,
+.btn-accent {
+  background: var(--color-accent) !important;
+  border-color: var(--color-accent) !important;
+  color: #0f1117 !important;
+  font-weight: 600;
+}
+
+.p-button.p-button-accent:hover,
+.btn-accent:hover {
+  background: var(--color-accent-hover) !important;
+  border-color: var(--color-accent-hover) !important;
+}
+
+.p-confirmdialog {
+  background: var(--color-surface) !important;
+  border: 1px solid var(--color-border) !important;
+}
+
+.p-confirmdialog .p-dialog-header {
+  background: var(--color-surface-2) !important;
+  color: var(--color-text) !important;
+}
+
+.p-confirmdialog .p-dialog-content {
+  background: var(--color-surface) !important;
+  color: var(--color-text) !important;
+}
+
+.p-confirmdialog .p-dialog-footer {
+  background: var(--color-surface) !important;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-success {
+  color: var(--color-success);
+}
+
+.text-danger {
+  color: var(--color-danger);
+}
